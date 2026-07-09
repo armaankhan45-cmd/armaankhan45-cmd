@@ -190,7 +190,7 @@ Python • Flask • Naive Bayes • NLP
 
 💼 **LinkedIn:** https://www.linkedin.com/in/armaan-khan-098563321
 
-📧 **Email:** [armaan.khan8707@gmail.com](mailto:armaan.khan8707@gmail.com)
+📧 **Email:** [armaankhan87077@gmail.com](mailto:armaankhan87077@gmail.com)
 
 📍 **Location:** Mumbai, Maharashtra, India
 
